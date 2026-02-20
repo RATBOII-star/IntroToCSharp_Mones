@@ -1,0 +1,7 @@
+C:\Users\john mones\source\repos\Prelimact01\Prelimact01\bin\Debug\Prelimact01.exe.config
+C:\Users\john mones\source\repos\Prelimact01\Prelimact01\bin\Debug\Prelimact01.exe
+C:\Users\john mones\source\repos\Prelimact01\Prelimact01\bin\Debug\Prelimact01.pdb
+C:\Users\john mones\source\repos\Prelimact01\Prelimact01\obj\Debug\Prelimact01.csproj.AssemblyReference.cache
+C:\Users\john mones\source\repos\Prelimact01\Prelimact01\obj\Debug\Prelimact01.csproj.CoreCompileInputs.cache
+C:\Users\john mones\source\repos\Prelimact01\Prelimact01\obj\Debug\Prelimact01.exe
+C:\Users\john mones\source\repos\Prelimact01\Prelimact01\obj\Debug\Prelimact01.pdb
